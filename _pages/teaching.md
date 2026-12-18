@@ -12,7 +12,7 @@ _Public Financial Management (ATI 5252)_ <br>
 Term II | [course page](https://handbook.monash.edu/2027/units/ATI5252)
 
 _Sustainability Measurement (ATI 5434)_ <br>
-Term IV | [course page](https://handbook.monash.edu/2026/units/ATI5434)
+Term IV | [course page](https://handbook.monash.edu/2026/units/ATI5434) | [prompt](https://docs.google.com/gview?embedded=true&url=https://asuryoprabowo.github.io/files/teaching_final_t42026.docx)
 
 <br />
 
