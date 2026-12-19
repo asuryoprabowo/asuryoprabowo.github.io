@@ -36,10 +36,11 @@ I flew down to Monash’s Clayton and Caulfield campuses in Melbourne. Together 
 <br />
 
 _November 3, 2026_ <br />
-A new graduate course I proposed has been approved! [ATI5252 Public Financial Management](https://handbook.monash.edu/current/units/ATI5252) will be offered as an elective for the first time at Monash Indonesia in the 2027 academic year. If you're a Monash student, you can enroll through WES as usual.
+A new graduate course I proposed was approved! [ATI5252 Public Financial Management](https://handbook.monash.edu/current/units/ATI5252) will be offered as an elective for the first time at Monash Indonesia in the 2027 academic year. It builds on a [similar course](https://handbook.monash.edu/2025/units/APG5998) at Monash Australia, with adaptations for the context of developing countries. If you're a Monash student, you can enroll through WES as usual.
 
 <br />
 
+_September 14-16, 2026_ <br />
 I presented at the 27th Global Conference on Environmental Taxation in Berlin, Germany. Organized by the Potsdam Institute for Climate Impact Research (PIK), the theme was “Fiscal Instruments for International Climate Action.”
 
 <br />
