@@ -40,11 +40,6 @@ A new graduate course I proposed was approved! [ATI5252 Public Financial Managem
 
 <br />
 
-_September 14-16, 2026_ <br />
-I presented at the 27th Global Conference on Environmental Taxation in Berlin, Germany. Organized by the Potsdam Institute for Climate Impact Research (PIK), the theme was “Fiscal Instruments for International Climate Action.”
-
-<br />
-
 _September 21-23, 2026_ <br />
 Good news -- my collaborative project on climate politics and policies with [Quynh Nguyen](https://www.wyssacademy.org/en/about-us/team/prof-dr-quynh-nguyen) and [Phan Thi Thuc Anh](https://vinuni.edu.vn/people/phan-thi-thuc-anh/) has been awarded funding by the Leading House Asia Pacific. We kicked off the project with a workshop in Bern, Switzerland. Next workshops will be in Indonesia and Vietnam in 2027.
 
